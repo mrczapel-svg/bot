@@ -1,0 +1,103 @@
+EurGbp spadek
+EurAud spadek
+EurChf kup
+UsdCad kup
+UsdChf kup
+UsdJpy kup
+AudCad kup
+AudChf kup
+AudJpy kup
+CadChf kup
+GbpCad kup
+GbpChf kup
+GbpJpy kup
+
+Egzotyczne
+
+ChfHuf spadek
+ChfNok spadek
+
+Delta patrzeć jakiś ponad przeciętny volumen i czy volumen nie był na news
+
+6a 60 min 20000 https://tradingeconomics.com/australia/commodity-prices-yoy, https://tradingeconomics.com/china/gdp-growth,https://tradingeconomics.com/china/construction-pmi,cen iron ore, https://tradingeconomics.com/australia/exports
+6b 60 min 30000
+6c 60 min 20000 https://tradingeconomics.com/canada/crude-oil-production,https://tradingeconomics.com/canada/exports,prognoza eksportu produktów energetycznych lub ropy bank of canada i edc.ca
+6e 60 min 50000
+6j 60 min 30000
+6n 60 min 8000 https://tradingeconomics.com/new-zealand/exports, Fonterra prognozy cen mleka, produkcja mleka i pogoda szukac na stronach, https://tradingeconomics.com/china/gdp-growth 
+6s 60 min 5000,10000 zagranie na usd
+
+
+GBPUSD
+LGBP LONG
+GBUS SHORT
+FXB LONG
+LGB3 LONG
+
+USDGBP
+GBUS LONG
+USGB SHORT
+
+
+CADUSD
+FXC
+
+EURUSD
+LEU3 LONG
+SEU3 SHORT
+ULE LONG
+EUO SHORT
+FXE long
+
+CHFEUR
+CHE3 SHORT
+ECH3 LONG
+
+AUDUSD
+FXA LONG
+LAU3 LONG
+SAU3 SHORT
+
+JPYUSD
+YCL LONG
+YCS SHORT
+FXY LONG
+LJP3 LONG
+SJP3 SHORT
+
+EURGBP
+EUP3 LONG
+SUP3 SHORT
+GBUR LONG
+URGB SHORT
+
+JPYEUR
+EJP3
+JPE3
+
+CHFUSD
+FXF
+
+JPYGBP
+GBJP LONG
+JPGB SHORT
+
+CHFGBP
+GBCH LONG
+CHGB SHORT
+
+
+EUR/JPY RY
+EUR/CAD ECD
+EUR/GBP RP
+EUR/CHF RF
+EUR/AUD EAD
+GBP/JPY PJY
+
+
+jak jest risk off to waluty bezpieczne rosną ale rośnie ta która ma mniejsze zadłużenie do pkb lub wyceniana jest podwyżka
+
+jeśli na parze walutowej rynek wycenia podwyżki na jedną i drugą walutę to zyskuje ta która ma najbliższe posiedzenie 
+
+jeśli na parze walutowej,banki mają tą same datę posiedzenia to zyskuje ta co ma większe prawdopodobieństwo
+
